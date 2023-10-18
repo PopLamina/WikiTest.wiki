@@ -1,9 +1,21 @@
-# Location A
+# Town 1
+## Location A
 * test 
 * test
-# Location B
+## Location B
 * test 
 * test
-# Location C 
+## Location C 
+* test 
+* test  
+
+# Town 2
+## Location D
+* test 
+* test
+## Location E
+* test 
+* test
+## Location F 
 * test 
 * test
